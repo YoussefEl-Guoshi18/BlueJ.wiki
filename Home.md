@@ -6,7 +6,7 @@
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
 ## Course: {Games Development}
-A paragraph of your interests in computing and why you enrolled in your course
+I chose Games Development because there are a lot of skills I can learn like using a game engine, 3D modelling, etc.
 
 ## CO452 Lesson : {Tues 9:00 Nick}
 1. [App21-01-Enrollments](https://github.com/YoussefEl-Guoshi18/BlueJ/wiki/App-211)   
